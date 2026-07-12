@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebook-generated data
+input/
+output/
+*.pdf
+*.zip
+*.log
+
+# Notebook checkpoints
+.ipynb_checkpoints/
