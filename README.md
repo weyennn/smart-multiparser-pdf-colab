@@ -152,6 +152,9 @@ Parser dokumen tidak menjamin tabel, formula, superscript, merged cells, atau an
 - Jangan memasang Marker/MinerU jika Docling sudah memadai.
 - `OCR_JOBS=2` lebih aman untuk RAM Colab.
 - Model pertama kali dapat membutuhkan download tambahan.
+- Marker/MinerU memakai `virtualenv` yang kompatibel dengan runtime Python 3.12 Colab; environment setengah jadi dibersihkan otomatis sebelum retry.
+- Setiap eksekusi mempunyai `run_id` di manifest agar retry dan record duplikat dapat dibedakan.
+- Kegagalan fallback membuat status dokumen gagal, bukan sukses semu; detailnya tersedia pada log terkait.
 - Isi `/content` hilang ketika runtime reset; hasil di Google Drive tetap tersimpan.
 - Jangan menyimpan dokumen sensitif pada Drive atau runtime yang tidak sesuai kebijakan organisasi.
 
